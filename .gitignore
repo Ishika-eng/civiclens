@@ -5,3 +5,8 @@ venv/
 .env
 backend/civiclens.db
 .DS_Store
+.venv/
+deck/node_modules/
+deck/*.pdf
+deck/slide-*.jpg
+.claude/
