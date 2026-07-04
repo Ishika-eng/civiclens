@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "civiclens",
+      "runtimeExecutable": "/Users/ishikamahadar/Documents/APAC/civiclens/.venv/bin/python",
+      "runtimeArgs": ["main.py"],
+      "cwd": "/Users/ishikamahadar/Documents/APAC/civiclens/backend",
+      "port": 8080
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CivicLens — Decision Intelligence Platform</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">◈</div>
+      <div>
+        <h1>CivicLens</h1>
+        <span class="tagline">AI Decision Intelligence for Communities</span>
+      </div>
+    </div>
+    <div class="ai-badge" id="aiBadge">…</div>
+  </header>
+
+  <section class="kpis" id="kpis"></section>
+
+  <nav class="tabs">
+    <button class="tab active" data-tab="ask">💬 Ask</button>
+    <button class="tab" data-tab="insights">⚡ Insights</button>
+    <button class="tab" data-tab="forecast">📈 Forecast</button>
+    <button class="tab" data-tab="decide">✅ Decide &amp; Act</button>
+  </nav>
+
+  <main>
+    <!-- ASK -->
+    <section class="panel active" id="tab-ask">
+      <div class="chat" id="chat">
+        <div class="msg bot">
+          <p>Hi! I'm your decision intelligence assistant. Ask me about complaints, air
+          quality, trends, or city policies. Try a chip below.</p>
+        </div>
+      </div>
+      <div class="chips" id="chips"></div>
+      <form class="composer" id="composer">
+        <input id="q" placeholder="Ask a question about your city…" autocomplete="off" />
+        <button type="submit">Ask</button>
+      </form>
+    </section>
+
+    <!-- INSIGHTS -->
+    <section class="panel" id="tab-insights">
+      <div class="panel-head">
+        <h2>Proactive Insights</h2>
+        <span class="muted">Anomalies auto-detected across services — no query needed.</span>
+      </div>
+      <div id="insights" class="cards"></div>
+    </section>
+
+    <!-- FORECAST -->
+    <section class="panel" id="tab-forecast">
+      <div class="panel-head">
+        <h2>Predictive Forecast</h2>
+        <div class="controls">
+          <select id="fcMetric">
+            <option value="complaints">Complaint volume</option>
+            <option value="aqi">Air quality (AQI)</option>
+          </select>
+          <select id="fcWard"></select>
+          <button id="fcRun">Forecast</button>
+        </div>
+      </div>
+      <div id="forecastOut"></div>
+    </section>
+
+    <!-- DECIDE -->
+    <section class="panel" id="tab-decide">
+      <div class="panel-head">
+        <h2>Recommendations &amp; Automated Actions</h2>
+        <span class="muted">Evidence-backed recommendations you can act on in one click.</span>
+      </div>
+      <div id="recSummary" class="summary"></div>
+      <div id="recs" class="cards"></div>
+      <h3 class="mt">Action Log</h3>
+      <div id="dispatchLog" class="log"></div>
+    </section>
+  </main>
+
+  <footer>
+    <span>CivicLens · Built for the AI Decision Intelligence challenge · Google Cloud ready
+    (Gemini · Cloud Run · BigQuery · ADK)</span>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
